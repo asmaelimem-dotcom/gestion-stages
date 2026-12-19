@@ -1,0 +1,16 @@
+# Backend
+backend/target/
+*.class
+*.log
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.output/
+frontend/.tanstack/
+frontend/.nitro/
+frontend/.wrangler/
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
